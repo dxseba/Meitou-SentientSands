@@ -12,6 +12,7 @@ public sealed class SentientSandsMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         ServerMessage.Mod = context.Id;
         var settings = new SentientSettings();
         context.AddSettings(settings);

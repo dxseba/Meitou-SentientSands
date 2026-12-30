@@ -1,0 +1,202 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+
+
+msgid "player "
+msgstr "игрок "
+
+msgid "The deal fell through: a side no longer holds its part."
+msgstr "Сделка провалилась: сторона больше не держит свою часть."
+
+msgid "Anyone"
+msgstr "Кто-нибудь"
+
+msgid "(Whispered) "
+msgstr "(Шёпотом) "
+
+msgid "(Yelled) "
+msgstr "(Криком) "
+
+msgid "Loading the conversation..."
+msgstr "Загрузить разговор..."
+
+msgid "No open conversation."
+msgstr "Нет активного разговора."
+
+msgid "Could not load the conversation."
+msgstr "Не смог загрузить разговор."
+
+msgid "Who speaks: the next of your characters"
+msgstr "Кто говорит: следующий из ваших персонажей"
+
+msgid "Barter"
+msgstr "Обмен"
+
+msgid "Trade"
+msgstr "Торговля"
+
+msgid "Who you talk to: the next character near the speaker, or Anyone"
+msgstr "С кем ты разговариваешь: следующий персонаж рядом с говорящим, или Кто угодно"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Trigger Radiant"
+msgstr "Сияющий триггер"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Accept"
+msgstr "Принять"
+
+msgid "Decline"
+msgstr "Отклонить"
+
+
+
+
+msgid "How about this deal?"
+msgstr "Как насчет этой сделки?"
+
+msgid "Port 5000 already in use. Skipping companion launch."
+msgstr "Порт 5000 уже используется. Пропуск запуска компаньона."
+
+msgid "Companion ready on 127.0.0.1:5000."
+msgstr "Спутник готов к работе 127.0.0.1:5000."
+
+msgid "Cannot launch Python. Check Python 3 and the original server installation."
+msgstr "Нельзя запускать Python. Проверьте Python 3 и исходную установку сервера."
+
+
+msgid "New entry"
+msgstr "Новая запись"
+
+msgid "Edit rumor"
+msgstr "Изменить слух"
+
+msgid "Generate rumor"
+msgstr "Создать слух"
+
+msgid "Keep rumor"
+msgstr "Сохранить слух"
+
+msgid "Delete rumor"
+msgstr "Удалить слух"
+
+msgid "Add event"
+msgstr "Добавить событие"
+
+msgid "Delete event"
+msgstr "Удалить событие"
+
+msgid "The server does not answer."
+msgstr "Сервер не отвечает."
+
+msgid "Favourites changed."
+msgstr "Фавориты изменились."
+
+msgid "Entry added."
+msgstr "Вход добавлен."
+
+msgid "Job abandoned."
+msgstr "От работы отказались."
+
+msgid "The rumour is in the editor: change it and Keep it."
+msgstr "Слух в редакторе: измените и сохраните."
+
+msgid "Rumour kept."
+msgstr "Слухи сохранились."
+
+msgid "Rumour deleted."
+msgstr "Слухи удалены."
+
+msgid "Event added."
+msgstr "Событие добавлено."
+
+msgid "Event deleted."
+msgstr "Событие удалено."
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Open it in your browser for the settings, campaigns and LLM providers."
+msgstr "Откройте его в своем браузере для настроек, кампаний и провайдеров LLM."
+
+msgid "The event is gone."
+msgstr "Событие ушло."
+
+msgid "Open the SSR hub"
+msgstr "Открыть хаб ССР"
+
+msgid "Chat (hovered character, else nearest NPC)"
+msgstr "Чат (зависший персонаж, ближайший NPC)"
+
+msgid "Start local server"
+msgstr "Запустите локальный сервер"
+
+msgid "Launch the original Workshop server with Python on entering the game. Restart to apply."
+msgstr "Запустите оригинальный сервер Workshop с Python при входе в игру. Перезагрузите, чтобы подать заявку."
+
+msgid "Open setup in browser"
+msgstr "Открытая настройка в браузере"
+
+msgid "Open the dashboard when the server has no provider configuration yet."
+msgstr "Откройте панель инструментов, когда сервер еще не имеет конфигурации провайдера."
+
+msgid "Server address"
+msgstr "Адрес сервера"
+
+msgid "Automatic startup only applies to the default local address."
+msgstr "Автоматический запуск применяется только к локальному адресу по умолчанию."
+
+msgid "Hold the NPC while talking"
+msgstr "Держите NPC во время разговора"
+
+msgid "The NPC stops and stays while the chat window is open on it."
+msgstr "NPC останавливается и остается, пока окно чата открыто."
+
+msgid "Radiant talks"
+msgstr "Сияющие беседы"
+
+msgid "Your characters and nearby NPCs talk among themselves now and then (the server also switches it)."
+msgstr "Ваши персонажи и соседние NPC время от времени общаются между собой (сервер также переключает его)."
+
+msgid "Hire contract package"
+msgstr "Нанять контрактный пакет"
+
+msgid "AI package a hired NPC's squad runs (string id; Bodyguard by default)."
+msgstr "Пакет AI наемного отряда NPC работает (string id; Bodyguard по умолчанию)."
+
+msgid "Sentient Sands: could not read the imported save's character ids: "
+msgstr "Sentient Sands: не смог прочесть идентификаторы символов импортированного сохранения: "
+
+msgid "the trade window could not be opened (the port needs an update)"
+msgstr "Торговое окно не может быть открыто (порт нуждается в обновлении)."
+
+msgid "Not enough cats."
+msgstr "Недостаточно катов."
+
+msgid "It looks like your squad is a little full."
+msgstr "Похоже, твой отряд немного полон."
+
+msgid "SentientSands pipe"
+msgstr "Песчаная труба"
+
+msgid "Message for"
+msgstr "Сообщение для"
+
+msgid "Talking to:"
+msgstr "Собеседник:"
+
+msgid "You get"
+msgstr "Вы получаете"
+
+msgid "You give"
+msgstr "Вы отдаёте"

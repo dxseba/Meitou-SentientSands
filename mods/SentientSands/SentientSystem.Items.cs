@@ -38,7 +38,7 @@ sealed partial class SentientSystem
 
     void Short(World world, string action, string name, int moved, int count)
     {
-        world.Post($"The deal moved {moved} of {count} {name}.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Передано {moved} из {count} ед. товара «{name}»." : $"The deal moved {moved} of {count} {name}."));
         log($"{action} {name}: moved {moved} of {count} (not held under that name, or no room)");
     }
 

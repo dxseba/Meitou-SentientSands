@@ -182,7 +182,7 @@ sealed partial class SentientSystem(SentientSettings settings, PopulationData po
 
         if (world.Player.Money < fee)
         {
-            world.Post("Not enough cats.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Недостаточно катов." : "Not enough cats."));
             return;
         }
 
@@ -190,7 +190,7 @@ sealed partial class SentientSystem(SentientSettings settings, PopulationData po
 
         world.Player.Money -= fee;
         if (npc.SlaveState != 0) FixtureRegistry.ClearSlave(world, npc);
-        world.Post($"{npc.Name} joined your squad.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{npc.Name} теперь в вашем отряде." : $"{npc.Name} joined your squad."));
     }
 
     string? RecruitRefusal(World world, int n, CharacterCold npc)
